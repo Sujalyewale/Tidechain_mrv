@@ -1,0 +1,71 @@
+await creditToken.hasRole(await creditToken.MINTER_ROLE(), deployer.address);
+await creditToken.grantRole(await creditToken.MINTER_ROLE(), deployer.address);
+let creditToken = await ethers.getContractAt("CreditToken", "0x5FbDB2315678afecb367f032d93F642f64180aa3");
+const [deployer] = await ethers.getSigners();
+await CreditToken.hasRole(await CreditToken.MINTER_ROLE(), deployer.address);
+await CreditToken.grantRole(await CreditToken.MINTER_ROLE(), deployer.address);
+const CreditToken = await ethers.getContractAt("CreditToken", "0x5FbDB2315678afecb367f032d93F642f64180aa3");
+const [deployer] = await ethers.getSigners();
+await CreditToken.hasRole(await CreditToken.MINTER_ROLE(), deployer.address);
+await CreditToken.grantRole(await CreditToken.MINTER_ROLE(), deployer.address);
+const CreditToken = await ethers.getContractAt("Cr80aa3");
+const [deployer] = await ethers.getSigners();
+await token.hasRole(MINTER_ROLE, "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512");
+await token.connect(deployer).grantRole(MINTER_ROLE, "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512");
+const MINTER_ROLE = await token.MINTER_ROLE();
+const token = await ethers.getContractAt("CreditToken", "0x5FbDB2315678afecb367f032d93F642f64180aa3");
+const [deployer] = await ethers.getSigners();
+await token.grantRole(await token.MINTER_ROLE(), "0xf39Fd6e51aad88f6f4ce6aB8827279cffFb92266");
+const token = await ethers.getContractAt("CreditToken", "<CREDIT_TOKEN_ADDRESS>");
+console.log("Mumbai Balance:", ethers.formatEther(bal), "MATIC");
+const bal = await ethers.provider.getBalance(await deployer.getAddress());
+console.log("Deployer address:", await deployer.getAddress());
+const [deployer] = await ethers.getSigners();
+const { ethers } = require("hardhat");
+console.log("Sepolia Balance:", ethers.formatEther(bal), "ETH");
+const bal = await ethers.provider.getBalance(address);
+// 4. Get deployer's balance in ETH
+console.log("Deployer address:", address);
+const address = await deployer.getAddress();
+// 3. Get deployer's address
+const [deployer] = await ethers.getSigners();
+// 2. Get the first signer (account)
+const { ethers } = require("hardhat");
+// 1. Load ethers
+npx hardhat console --network sepolia
+console.log("Sepolia Balance:", ethers.formatEther(bal), "ETH");
+const bal = await ethers.provider.getBalance(await signer.getAddress());
+console.log("Deployer address:", await 
+const [signer] = await ethers.getSigners();  // 3️⃣ Get signer using ethers
+const ethers = hre.ethers;           // 2️⃣ Load ethers from Hardhat
+const hre = require("hardhat");      // 1️⃣ Load Hardhat runtime
+.exit
+console.log("Sepolia Balance:", ethers.formatEther(bal), "ETH");
+const bal = await ethers.provider.getBalance(await signer.getAddress());
+console.log("Deployer address:", await signer.getAddress());
+const
+const ethers = hre.ethers;              // ✅ load ethers FIRST
+const hre = require("hardhat");
+.exit
+console.log("Sepolia Balance:", ethers.formatEther(bal), "ETH");
+const bal = await ethers.provider.getBalance(await signer.getAddress());
+console.log("Deployer address:", await signer.getAddress());
+const
+const ethers = hre.ethers; // ✅ This loads ethers from Hardhat
+const hre = require("hardhat");
+console.log("Sepolia Balance:", ethers.formatEther
+const bal = await ethers.provider.getBalance(await signer.getAddress());
+console.log("Deployer address:", await signer.getAddress());
+const [signer] = await ethers.getSigners();
+console.log(balanceMatic);
+const balanceMatic = Number(balanceWei) / 1e18;
+const signer1 = (await ethers.getSigners())[0];
+balance / 1e18;  // shows balance in MATIC
+const balance = await ethers.provider.getBalance(await signer.getAddress());
+const [signer] = await ethers.getSigners();
+(await signer.getBalance()) / 1e18;
+const [signer] = await ethers.getSigners();
+(await signer.getBalance()).toString();
+const [signer] = await ethers.getSigners();
+> (await signer.getBalance()).toString()
+> const [signer] = await ethers.getSigners()

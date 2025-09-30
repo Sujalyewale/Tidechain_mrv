@@ -1,0 +1,27 @@
+version: "3.8"
+
+services:
+  db:
+    image: postgres:15
+    container_name: tidechain_postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: Sujal@15
+      POSTGRES_DB: tidechain_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - db-data:/var/lib/postgresql/data
+
+  ipfs:
+    image: ipfs/go-ipfs:latest
+    container_name: tidechain_ipfs
+    ports:
+      - "5001:5001" # IPFS API
+      - "8080:8080" # Gateway
+    volumes:
+      - ipfs-data:/data/ipfs
+
+volumes:
+  db-data:
+  ipfs-data:
